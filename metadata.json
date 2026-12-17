@@ -1,0 +1,6 @@
+{
+  "name": "HERNESS",
+  "description": "Technical alpine climbing harnesses, custom load-rated rigging studio, and Nordic hardware engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
